@@ -32,6 +32,10 @@ height: 40.5vw; margin: 0 auto; position: absolute; top: 0.8vw; left: -3.6vw; ri
 .scope :global(.pageflip-page){background: #1b76cb00; width: 100%; height: 100%; perspective: 75vw;}
 .scope :global(.mobile-page-count) { display: none; }
 .HomeFlipBook{position: relative; z-index: 999;}
+.scope :global(.page-dots) { display: flex; align-items: center; justify-content: center; gap: .7vw; }
+.scope :global(.page-dots.Inner) {margin-bottom: 5.69vw;}
+.scope :global(.page-dot) {width: .7vw; height: .7vw; border-radius: 50%; background: var(--color-muted); transition: all 0.3s ease; border: solid .1vw var(--color-primary);}
+.scope :global(.page-dot.active) { background: var(--color-primary); transform: scale(1.3); }
 /* .scope :global(.pageflip-page.--right) {
   transform-origin: left center;
   transform: perspective(1000px) rotateY(-15deg);
@@ -113,11 +117,10 @@ height: 40.5vw; margin: 0 auto; position: absolute; top: 0.8vw; left: -3.6vw; ri
 /* .scope :global(.book-carousel-dots) {gap: 30px;} */
 .scope :global(.book-carousel-dots button) {background: #151b584d; width: 22px; height: 22px;}
 .scope :global(.book-carousel-dots button.is-active) {background: #151B58; width: 22px; height: 22px;}
-.scope :global(.flipbook-wrapper .book-meta) {margin-bottom: 5.69vw; margin-top: 0.5vw; display: flex; align-items: end; justify-content: center;}
+.scope :global(.flipbook-wrapper .book-meta) {margin-top: 0.5vw; display: flex; align-items: end; justify-content: center;}
 /* .scope :global(.flipbook-wrapper .book-meta .nav-btn) {font-family: var(--font-heading); font-weight: 500; font-size: 17px;} */
 .scope :global(.flipbook-wrapper .book-meta .page-count) {color: #000; font-size: 1.5vw; background: url("../Images/New/pagebg.webp") no-repeat top center; background-size: cover; width: 15.31vw; height: 6.94vw; display: inline-block; text-align: center; padding: 3.25vw 1.25vw 1.31vw;}
 .HomeFlipBook {position: relative; z-index: 999;}
-
 .scope :global(.homePageFlipWrap.flipbook-wrapper) { margin-top: -27vw;}
 .scope :global(.homePageFlipWrap .book-carousel) { width: min(58.5vw, 100%); max-width: 100%; display: grid; grid-template-columns: 5vw minmax(0, 1fr) 5vw; align-items: center; gap: 1vw; height: 30.81vw;  position: relative; margin-top: -3vw;}
 /* .scope :global(.homePageFlipWrap .book-carousel) {
@@ -212,6 +215,8 @@ height: 40.5vw; margin: 0 auto; position: absolute; top: 0.8vw; left: -3.6vw; ri
   .scope :global(.bookSubTitle) {width: 63vw; margin-top: -8vw;}
   .scope :global(.bookSubTitle .curveSubTextWrap) {width: 73vw; height: 14vw;}
   .scope :global(.bookSubTitle .curveSubText) {letter-spacing: 2px; font-size: 29px;}
+  .scope :global(.page-dots){gap: 1.5vw; margin-top: 1vw;}
+  .scope :global(.page-dot){width: 1.5vw; height: 1.5vw; border: none;}
 
   /* .scope :global(.homePageFlipWrap .book-carousel) {width: min(84.81vw, 100%); height: 47.81vw;} */
   .scope :global(.book-carousel) {width: min(84.81vw, 100%) !important; height: 47.81vw !important; grid-template-columns: 7vw minmax(0, 1fr) 7vw !important;}

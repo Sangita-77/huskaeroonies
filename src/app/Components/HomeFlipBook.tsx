@@ -359,7 +359,7 @@ useEffect(() => {
                     </defs>
                     <text>
                       <textPath href={`#${swipeCurveId}`} startOffset="50%">
-                        Swipe Right To
+                        Swipe Left To
                       </textPath>
                     </text>
                   </svg>
@@ -399,14 +399,27 @@ useEffect(() => {
             <textPath href="#_R_4lrlb_" startOffset="50%">Welcome to Huskyville!</textPath>
           </text>
         </svg> */}
-
-
         <div className="book-meta">
           <button className="nav-btn" onClick={goPrevious} disabled={!ready || currentPage === 0}><Image alt="left Arrow" src={Sliderpageprev}/></button>
-          <span className="page-count">Pages {firstVisiblePage}–{secondVisiblePage} / {images.length}</span>
+          <span className="page-count">Pages {firstVisiblePage}–{secondVisiblePage} of {images.length}</span>
           <button className="nav-btn" onClick={goNext} disabled={!ready}><Image alt="Right Arrow" src={Sliderpagenext}/></button>
         </div>
-
+        <div className="page-dots">
+          {images.map((_, index) => {
+            const pageNumber = index + 1;
+            return (
+              <span
+                key={index}
+                className={`page-dot ${
+                  pageNumber === firstVisiblePage ||
+                  pageNumber === secondVisiblePage
+                    ? "active"
+                    : ""
+                }`}
+              />
+            );
+          })}
+        </div>  
         <div className="FullScreen">
           <div className="swipeText"><Image alt="Swipe Icon" src={Swipeimg}/><p>Swipe to turn the page</p></div>
           <button onClick={toggleFullscreen}>

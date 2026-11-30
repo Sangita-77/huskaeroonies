@@ -154,9 +154,9 @@ useEffect(() => {
     }
 
     setReady(false);
-
     try {
-      const { PageFlip } = await import("page-flip");
+      const PageFlipModule = await import("page-flip");
+      const PageFlip = PageFlipModule.PageFlip;
 
       if (cancelled || !bookElement.current) return;
 
@@ -369,7 +369,7 @@ useEffect(() => {
               <defs> <path id={swipeCurveId} d="M 274.75,100 A 897.92,897.92 0 0 1 749.25,100" /> </defs>
               <text> 
                 <textPath href={`#${swipeCurveId}`} startOffset="50%">
-                  Swipe Right To
+                  Swipe Left To
                 </textPath> 
               </text>
             </svg>
@@ -424,7 +424,22 @@ useEffect(() => {
           <span className="page-count">Pages {firstVisiblePage}–{secondVisiblePage} / {images.length}</span>
           <button className="nav-btn" onClick={goNext} disabled={!ready}><Image alt="Right Arrow" src={Sliderpagenext}/></button>
         </div>
-
+        <div className="page-dots Inner">
+          {images.map((_, index) => {
+            const pageNumber = index + 1;
+            return (
+              <span
+                key={index}
+                className={`page-dot ${
+                  pageNumber === firstVisiblePage ||
+                  pageNumber === secondVisiblePage
+                    ? "active"
+                    : ""
+                }`}
+              />
+            );
+          })}
+        </div>  
         
 
         {/* <div className="book-carousel-dots" aria-label="Book selection">
