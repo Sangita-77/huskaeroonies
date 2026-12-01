@@ -229,7 +229,7 @@ height: 40.5vw; margin: 0 auto; position: absolute; top: 0.8vw; left: -3.6vw; ri
   .scope :global(.homePageFlipWrap .adventureText img) {width: 42.31vw; margin-bottom: 1.6vw;}
   .scope :global(.homePageFlipWrap .adventureText .exploreBtnWrap a) {width: 47.18vw; height: 8.95vw; padding: .5vw 5vw; font-size: 3.8vw; border-bottom: .8vw solid #151b58; box-shadow: 0 0 0 0.6vw #fff;}
   .scope :global(.homePageFlipWrap .adventureText .exploreBtnWrap a)::after {width: 4.5vw; height: 3.19vw; right: 2.7vw;}
-  .scope :global(.flipbook-wrapper .book-meta .page-count) {width: 39.23vw; height: 17.44vw; padding: 8.8vw 1.25vw 3.31vw; font-size: 3.33vw;}
+  .scope :global(.flipbook-wrapper .book-meta .page-count) {width: 39.23vw; height: 18vw; padding: 8.8vw 1.25vw 3.31vw; font-size: 3.33vw;}
   .scope :global(.pageflip-content img) {border-radius: 3.08vw;}
   .scope :global(.nav-btn) {padding: 2.05vw 2.31vw 1.54vw; margin-bottom: 2vw; z-index: 999;}
   .scope :global(.nav-btn img) {width: 3vw; height: 3vw;}
