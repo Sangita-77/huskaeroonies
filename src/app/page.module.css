@@ -960,6 +960,10 @@ filter: contrast(1.05) saturate(1.04) brightness(1.03);
 .navItem.ProfileNav .dropdownIcon {width: 0.94vw;}
 
 
+.BannerLogoMob,
+.BlueRibbonMob,
+.logoMob {display: none;}
+
 
 /* -------- Responsive  */
 @media (min-width: 1025px) and (max-width: 1480px) {
@@ -1126,6 +1130,12 @@ width: 100%; display: flex; align-items: center; justify-content: start; column-
 .swipeRightTxt,
 .TurnThePage {display: none;}
 
+.BannerLogoDesk,
+.BlueRibbonDesk,
+.logoDesk {display: none;}
+.BannerLogoMob,
+.BlueRibbonMob,
+.logoMob {display: block;}
 
 }
 

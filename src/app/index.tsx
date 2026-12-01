@@ -11,7 +11,9 @@ import styles from "./page.module.css";
 import Header from "./Components/header";
 import Footer from "./Components/footer";
 import BannerLogo from "./Images/New/MainLogo.webp";
+import BannerLogoMob from "./Images/New/MainLogoM.webp";
 import BlueRibbon from "./Images/New/BlueRibbon.webp";
+import BlueRibbonMob from "./Images/New/BlueRibbonM.webp";
 import HomeFlipBook from "./Components/HomeFlipBook";
 import styless from "./flip-book/flip-book.module.css";
 import BookPromo from "../app/Components/bookCard";
@@ -232,8 +234,10 @@ useEffect(() => {
           </div>
         </div>
       </div>
-      <Image src={BannerLogo} alt="Bridge" priority className={styles.BannerLogo} />
-      <Image src={BlueRibbon} alt="Bridge" priority className={styles.BlueRibbon} />
+      <Image src={BannerLogo} alt="Bridge" priority className={`${styles.BannerLogo} ${styles.BannerLogoDesk}`} />
+      <Image src={BannerLogoMob} alt="Bridge" priority className={`${styles.BannerLogo} ${styles.BannerLogoMob}`} />
+      <Image src={BlueRibbon} alt="Bridge" priority className={`${styles.BlueRibbon} ${styles.BlueRibbonDesk}`} />
+      <Image src={BlueRibbonMob} alt="Bridge" priority className={`${styles.BlueRibbon} ${styles.BlueRibbonMob}`} />
       <div className={styles.Welcome}>         
         <svg className="curved-text" viewBox="120 0 790 150" preserveAspectRatio="none" >
           <defs> <path id={curveId} d="M 274.75,100 A 897.92,897.92 0 0 1 749.25,100" /> </defs>
