@@ -14,6 +14,7 @@ import UserIcon from "../Images/New/navusericon.svg";
 import DropdownIconW from "../Images/New/dropdowniconwhite.svg";
 import DropdownIconB from "../Images/New/dropdowniconblack.svg";
 import Logo from "../Images/New/MainLogo.webp";
+import LogoMob from "../Images/New/MainLogoM.webp";
 import WoodenPole from "../Images/New/woodenPoleimg.webp";
 import Mobilegrass from "../Images/New/mobilegrass.webp";
 import Mobilepups from "../Images/New/mobilepups.webp";
@@ -103,7 +104,7 @@ export default function Navbar() {
           menuOpen ? styles.mobileMenuOpen : ""
         }`}
       >
-        <a href="/"><Image src={Logo} alt="Logo" className={styles.logoM} /></a>
+        <a href="/"><Image src={LogoMob} alt="Logo" className={styles.logoM} /></a>
         <Image src={WoodenPole} alt="wooden Pole" className={styles.woodenPole} />
         <ul className={styles.mobileNavList}>
           {links.map(({ title, href, Icon }) => (
