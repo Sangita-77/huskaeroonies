@@ -1,11 +1,7 @@
 "use client";
-///////////////////////////////////////
 import { useMemo, useRef, useState, useEffect, useId } from "react";
-import { useRouter } from "next/navigation";
-////////////////////////////////////////
 import Image from "next/image";
 import Map from "./Images/New/HomeMap.webp";
-import MobileMap from "./Images/New/MobileMap.webp";
 import BridgeOne from "./Images/New/BridgeOne.webp";
 import BridgeTwo from "./Images/New/BridgeTwo.webp";
 import Cloud1 from "./Images/cloud1.webp";
@@ -22,8 +18,8 @@ import BookPromo from "../app/Components/bookCard";
 import NeighborhoodPups from "./Images/New/NeighborhoodPups.webp";
 import TheBigRace from "./Images/New/TheBigRace.webp";
 import SnowFall from "./Components/SnowFall";
-import Girldog from "./Images/New/girldog.webp";
-import Boydog from "./Images/New/boydog.webp";
+// import Girldog from "./Images/New/girldog.webp";
+// import Boydog from "./Images/New/boydog.webp";
 import CampaingDayBookIcon from "./Images/New/CampaingDayBookIcon.webp";
 import FireWood from "./Images/New/FireWood.webp";
 import SnowDayBook from "./Images/New/SnowDayBook.webp";
@@ -290,29 +286,29 @@ useEffect(() => {
   </div>
 
 <div className={styles.heroVideoContainer}>
-  <Image src={Girldog} alt="Girldog" priority className={styles.GirlDog} />
-  {/* <video key={`girl-${isIOS ? "ios" : "other"}`} className={styles.GirlDog} autoPlay muted loop playsInline preload="auto" >
+  {/* <Image src={Girldog} alt="Girldog" priority className={styles.GirlDog} /> */}
+  <video key={`girl-${isIOS ? "ios" : "other"}`} className={styles.GirlDog} autoPlay muted loop playsInline preload="auto" >
     <source
       src={
         isIOS
-          ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/girlDog.mov"
+          ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/girlDog-transparent-Check.mp4"
           : "https://dreamlogodesign.net/dev/animationsite/animationHtml/girlDog.webm"
       }
       type={isIOS ? "video/quicktime" : "video/webm"}
     />
-  </video> */}
+  </video> 
 
-  <Image src={Boydog} alt="Girldog" priority className={styles.BoyDog} />
-  {/* <video key={`boy-${isIOS ? "ios" : "other"}`} className={styles.BoyDog} autoPlay muted loop playsInline preload="auto" >
+  {/* <Image src={Boydog} alt="Girldog" priority className={styles.BoyDog} /> */}
+  <video key={`boy-${isIOS ? "ios" : "other"}`} className={styles.BoyDog} autoPlay muted loop playsInline preload="auto" >
     <source
       src={
         isIOS
-          ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/boyDog.mov"
+          ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/boyDog-transparent-Check.mp4"
           : "https://dreamlogodesign.net/dev/animationsite/animationHtml/boyDog.webm"
       }
       type={isIOS ? "video/quicktime" : "video/webm"}
     />
-  </video> */}
+  </video> 
 </div>
   </main>
   <Footer/>

@@ -249,6 +249,19 @@ useEffect(() => {
   const turnCurveId = useId();
   const [showFinger, setShowFinger] = useState(true);
 
+
+
+ const [isIOS, setIsIOS] = useState(false);
+
+useEffect(() => {
+  const isAppleDevice =
+    /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" &&
+      navigator.maxTouchPoints > 1);
+
+  setIsIOS(isAppleDevice);
+}, []);
+
   return (
     <>
       <Header logo={true} />
@@ -448,29 +461,29 @@ useEffect(() => {
       </div>
 
       <div className={styles.heroVideoContainer}>
-        <Image src={Girldog} alt="Girldog" priority className={styles.GirlDog} />
-        {/* <video key={`girl-${isIOS ? "ios" : "other"}`} className={styles.GirlDog} autoPlay muted loop playsInline preload="auto" >
+        {/* <Image src={Girldog} alt="Girldog" priority className={styles.GirlDog} /> */}
+        <video key={`girl-${isIOS ? "ios" : "other"}`} className={styles.GirlDog} autoPlay muted loop playsInline preload="auto" >
           <source
             src={
               isIOS
-                ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/girlDog.mov"
+                ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/girlDog-transparent-Check.mp4"
                 : "https://dreamlogodesign.net/dev/animationsite/animationHtml/girlDog.webm"
             }
             type={isIOS ? "video/quicktime" : "video/webm"}
           />
-        </video> */}
+        </video> 
 
-        <Image src={Boydog} alt="Girldog" priority className={styles.BoyDog} />
-        {/* <video key={`boy-${isIOS ? "ios" : "other"}`} className={styles.BoyDog} autoPlay muted loop playsInline preload="auto" >
+        {/* <Image src={Boydog} alt="Girldog" priority className={styles.BoyDog} /> */}
+        <video key={`boy-${isIOS ? "ios" : "other"}`} className={styles.BoyDog} autoPlay muted loop playsInline preload="auto" >
           <source
             src={
               isIOS
-                ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/boyDog.mov"
+                ? "https://dreamlogodesign.net/dev/animationsite/animationHtml/boyDog-transparent-Check.mp4"
                 : "https://dreamlogodesign.net/dev/animationsite/animationHtml/boyDog.webm"
             }
             type={isIOS ? "video/quicktime" : "video/webm"}
           />
-        </video> */}
+        </video> 
       </div>
 
       {/* {showBuyPrompt && (

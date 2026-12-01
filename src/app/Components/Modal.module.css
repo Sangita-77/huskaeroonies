@@ -9,7 +9,7 @@
 
 /* Husky Characters */ 
 .leftDog,
-.rightDog { z-index: 4; object-fit: contain; width: 14vw; height: 10vw; position: absolute; top: 4.7vw; } 
+.rightDog { z-index: 4; object-fit: contain; width: 14vw; height: 10vw; position: absolute; top: 5.4vw;} 
 .leftDog { left: 5%; } 
 .rightDog { right: 3%; }
 
