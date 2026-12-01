@@ -9,7 +9,7 @@
 
 /* Husky Characters */ 
 .leftDog,
-.rightDog { z-index: 4; object-fit: contain; width: 14vw; height: 10vw; position: absolute; top: 4.9vw; } 
+.rightDog { z-index: 4; object-fit: contain; width: 14vw; height: 10vw; position: absolute; top: 4.7vw; } 
 .leftDog { left: 5%; } 
 .rightDog { right: 3%; }
 
@@ -49,7 +49,7 @@
 /* Maybe Later */ 
 .maybeLater { margin-top: 1vw; background: transparent; border: none; color: #009ff5; font-size: 1.1vw; font-weight: 500; text-decoration: underline; cursor: pointer; font-family: var(--font-starlight) "starlight", "starlight Fallback" , sans-serif; letter-spacing: 0.1vw;} 
 .maybeLater:hover { color: #171c5c; } 
-.popupHeader h4{color: #009ff5; margin-bottom: 2vw;}
+.popupHeader h4{color: #009ff5; margin-bottom: 2vw; font-size: 1vw;}
 .flipbookPopupClose { color: #ffffff; cursor: pointer; background: #08a4ed; border: none; border-radius: 50%; width: 3.13vw; height: 3.13vw; font-size: 2vw; line-height: 2vw; position: absolute; top: 2vw; right: 2vw; z-index: 99;}
 
 
@@ -74,11 +74,11 @@
 /* Mobile */
 
 @media (max-width: 650px) {
+  .popupHeader h4{margin-bottom: 2vw; font-size: 2.5vw;}
   .popupOverlay { align-items: flex-start; padding: 1.846vw; } 
   .popupContainer { padding: 2.846vw 1.308vw 2.308vw; border: 1.077vw solid #079df4; border-radius: 8.615vw; width: 90%; top: 50%; transform: translateY(-50%) !important;} 
   .logo { max-width: 80%; width: 55vw;} 
-  .leftDog,
-  .rightDog { top: 28.5vw; width: 16.077vw; height: 15.385vw; }
+  .leftDog, .rightDog { width: 18.077vw; height: 21.385vw; top: 17vw;}
   .leftDog { left: 6px; } 
   .rightDog { right: 6px; } 
   .plansWrapper { grid-template-columns: 1fr; gap: 1.615vw; width: 95%; gap: 4.615vw;} 

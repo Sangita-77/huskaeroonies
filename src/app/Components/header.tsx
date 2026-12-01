@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Navbar from "./Navbar";
 import Image from "next/image";
 import Logo from "../Images/New/MainLogo.webp";
+import LogoMob from "../Images/New/MainLogoM.webp";
 import styles from "../page.module.css";
 
 interface HeaderProps {
@@ -35,11 +36,8 @@ export default function Header({ logo = true }: HeaderProps) {
       <div className={styles.headercontainer}>
         {showLogo && (
           <a href="/">
-            <Image
-              src={Logo}
-              alt="Logo"
-              className={styles.logo}
-            />
+            <Image src={Logo} alt="Logo" className={`${styles.logo} ${styles.logoDesk}`} />
+            <Image src={LogoMob} alt="Logo" className={`${styles.logo} ${styles.logoMob}`} />
           </a>
         )}
 
