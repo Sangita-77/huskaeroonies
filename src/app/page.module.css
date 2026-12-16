@@ -180,22 +180,24 @@ filter: contrast(1.05) saturate(1.04) brightness(1.03);
     margin: 0 auto;
     padding: 1.5vw .65vw 3.25vw;
     display: flex;
-    gap: 2vw;
+    gap: 3vw;
 }
  .headercontainer a img{width: 19vw; height: auto;}
-
-.headerLogo {
-    display: flex;
-    flex-shrink: 0;
-    will-change: transform, opacity, filter;
+ 
+ .headerLogo {
+   display: flex;
+   flex-shrink: 0;
+   will-change: transform, opacity, filter;
 }
 
 .logo {
-    width: 19vw;
-    height: auto;
-    display: block;
-    transition: transform 0.3s ease;
+  width: 19vw;
+  /* width: 10.13vw; */
+  height: auto;
+  display: block;
+  transition: transform 0.3s ease;
 }
+.headercontainer a .MeetBluelogo {width: 9.8vw; height: auto; margin-top: -0.85vw;}
 
 .headerLogo:hover .logo {
     transform: scale(1.04);
@@ -244,6 +246,9 @@ filter: contrast(1.05) saturate(1.04) brightness(1.03);
     border-radius: 4vw;
     border: solid .13vw #65acf3;}
 .navList li{gap: .5vw; display: flex; justify-content: center; align-items: center;}
+
+/* .homeHeadercontainer .nav {margin-top: -1.56vw;} */
+
 /* .navList li img{width: 3vw; height: auto; } */
 /* .navList .navLink:hover { text-shadow: 0 0 23px #000000; transition: .5s; } */
 /* .navList .active { text-shadow: 0 0 23px #000000; } */
@@ -990,6 +995,7 @@ filter: contrast(1.05) saturate(1.04) brightness(1.03);
                   flex-direction: column-reverse; row-gap: 0; align-items: end;}
 .headercontainer > a {margin: 0 auto;}
 .headercontainer > a img {width: 75vw; height: auto; margin-top: -10vw;}
+.headercontainer a .MeetBluelogo{width: 28vw; height: auto; margin-top: -12vw;}
 
 /* Hide desktop navigation */
 .navList { display: none; } 
